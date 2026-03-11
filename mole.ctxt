@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=mole
+comment0.text=\r\n\ Der\ mole\ ist\ der\ Gegner\ des\ Spiels.\ Die\ moles\ \u00E4rgern\ deinen\ Opa.\r\n\ Daher\ musst\ du\ ihn\ "vertreiben".\r\n\ \r\n\ @author\ (0le\ &\ Til0)\ \r\n\ @version\ (v.1\ 08.03.2020)\r\n
+comment1.params=
+comment1.target=void\ act()
+comment1.text=\r\nFalls\ ein\ mole\ mit\ einem\ Anderen\ \u00FCberlappt\ wird\ einer\ gel\u00F6scht.\r\n
+numComments=2

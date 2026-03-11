@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=number
+comment0.text=\r\n\ Die\ number\ zeigt\ ob\ sich\ in\ ihrem\ Umkreis(3x3)\ ein\ mole\ versteckt.\r\n\ \r\n\ @author\ (0le\ &\ Til0)\ \r\n\ @version\ (v.1\ 07.03.2020)\r\n
+comment1.params=
+comment1.target=void\ act()
+comment1.text=\r\n\ Es\ wird\ countandsetPicture()\ in\ einer\ Schleife\ ausgef\u00FChrt\ wenn\ auf\ Run\r\n\ gedr\u00FCckt\ wird.\r\n
+comment2.params=
+comment2.target=void\ countandsetPicture()
+comment2.text=\r\n\ countandsetPicture()\ z\u00E4hlt\ die\ moles\ in\ einen\ 3x3\ Feld(ohne\ das\ Feld\ auf\r\n\ dem\ die\ Number\ liegt)\ und\ zeigt\ demnach\ eine\ andere\ Nummer.\r\n
+numComments=3

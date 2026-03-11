@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=MoleWorld
+comment1.params=
+comment1.target=MoleWorld()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ populateWorld()
+comment3.text=\r\n\ populateWorld()\ erzeugt\ die\ Objekte\ f\u00FCr\ den\ Start\ des\ Spiels.\r\n
+numComments=4

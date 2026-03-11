@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=sword
+comment1.params=
+comment1.target=void\ act()
+comment1.text=\r\n\ Wenn\ das\ sword\ angeklickt\ wird,\ wird\ es\ durch\ ein\ tile\ ersetzt.\r\n
+numComments=2
