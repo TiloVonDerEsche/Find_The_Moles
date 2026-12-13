@@ -1,9 +1,9 @@
 #BlueJ class context
 comment0.target=Startmenu
-comment0.text=\r\n\ Das\ Startmenu\ wird\ als\ erstes\ angezeigt.\ Es\ erz\u00E4hlt\ die\ Story\ und\ erkl\u00E4rt\r\n\ Steuerung.\r\n\ \r\n\ @author(0le\ und\ Til0)\ \r\n\ @version(08.03.2020)\r\n
+comment0.text=\n\ Das\ Startmenu\ wird\ als\ erstes\ angezeigt.\ Es\ erz\u00E4hlt\ die\ Story\ und\ erkl\u00E4rt\n\ Steuerung.\n\ \n\ @author(0le\ und\ Til0)\ \n\ @version(08.03.2020)\n
 comment1.params=
 comment1.target=Startmenu()
 comment2.params=
 comment2.target=void\ act()
-comment2.text=\r\n\ Wenn\ das\ Startmenu\ geklickt\ wird,\ wird\ die\ MoleWorld\ gespawnt.\r\n
+comment2.text=\n\ Wenn\ das\ Startmenu\ geklickt\ wird,\ wird\ die\ MoleWorld\ gespawnt.\n
 numComments=3
